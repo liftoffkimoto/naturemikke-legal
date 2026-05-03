@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー｜いきものみっけ！</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&family=Noto+Sans+JP:wght@400;500&display=swap');
+
+    :root {
+      --green: #2d7a4f;
+      --green-light: #e8f5ee;
+      --green-mid: #4a9b6f;
+      --accent: #f59e0b;
+      --text: #1a2e1f;
+      --text-muted: #5a7a63;
+      --border: #c8e0d0;
+      --bg: #f7fdf9;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      font-size: 15px;
+    }
+
+    header {
+      background: var(--green);
+      padding: 32px 24px 28px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '🌿🐛🌸🐞🌿🦋🌿🐛🌸🐞🌿🦋';
+      position: absolute;
+      top: 8px; left: 0; right: 0;
+      font-size: 18px;
+      opacity: 0.3;
+      letter-spacing: 4px;
+    }
+
+    header::after {
+      content: '🌿🐛🌸🐞🌿🦋🌿🐛🌸🐞🌿🦋';
+      position: absolute;
+      bottom: 8px; left: 0; right: 0;
+      font-size: 18px;
+      opacity: 0.3;
+      letter-spacing: 4px;
+    }
+
+    .app-name {
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: 13px;
+      color: rgba(255,255,255,0.8);
+      margin-bottom: 6px;
+      letter-spacing: 2px;
+    }
+
+    header h1 {
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: 24px;
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    .updated {
+      text-align: right;
+      color: var(--text-muted);
+      font-size: 13px;
+      margin-bottom: 32px;
+    }
+
+    .intro {
+      background: var(--green-light);
+      border-left: 4px solid var(--green);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin-bottom: 40px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--green);
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 8px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2 .num {
+      background: var(--green);
+      color: #fff;
+      font-size: 12px;
+      width: 22px; height: 22px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    p { margin-bottom: 12px; }
+
+    ul {
+      padding-left: 0;
+      list-style: none;
+      margin-bottom: 12px;
+    }
+
+    ul li {
+      padding: 6px 0 6px 20px;
+      position: relative;
+      border-bottom: 1px dashed var(--border);
+      font-size: 14px;
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    ul li::before {
+      content: '🌱';
+      position: absolute;
+      left: 0;
+      font-size: 12px;
+      top: 8px;
+    }
+
+    .contact-box {
+      background: var(--green-light);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 12px;
+    }
+
+    .contact-box a {
+      color: var(--green-mid);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .contact-box a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 12px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+    }
+
+    .nav-link {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 10px 24px;
+      background: var(--green);
+      color: #fff;
+      border-radius: 24px;
+      text-decoration: none;
+      font-size: 14px;
+      font-family: 'Zen Maru Gothic', sans-serif;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="app-name">いきものみっけ！</div>
+  <h1>プライバシーポリシー</h1>
+</header>
+
+<div class="container">
+  <p class="updated">最終更新日：2026年5月3日</p>
+
+  <div class="intro">
+    LIFTOFF（以下「当方」）は、アプリ「いきものみっけ！」（以下「本アプリ」）における利用者の個人情報の取り扱いについて、以下のとおりプライバシーポリシーを定めます。
+  </div>
+
+  <section>
+    <h2><span class="num">1</span>収集する情報</h2>
+    <p>本アプリでは、以下の情報を収集することがあります。</p>
+    <ul>
+      <li>撮影した写真・画像データ（AI判定のために使用）</li>
+      <li>位置情報（みっけマップ機能のために使用。任意）</li>
+      <li>ニックネーム（ユーザーが任意で設定）</li>
+      <li>Apple IDによる認証情報（アカウント連携を行った場合）</li>
+      <li>アプリの利用履歴・はっけん記録</li>
+      <li>購入情報（サブスクリプション利用の場合）</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">2</span>情報の利用目的</h2>
+    <ul>
+      <li>生きもののAI判定サービスの提供</li>
+      <li>はっけん記録の保存・管理</li>
+      <li>みっけマップへの表示</li>
+      <li>バッジ・実績機能の提供</li>
+      <li>サブスクリプションの管理</li>
+      <li>アプリの改善・不具合対応</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">3</span>第三者への提供</h2>
+    <p>当方は、以下の場合を除き、収集した情報を第三者に提供しません。</p>
+    <ul>
+      <li>利用者本人の同意がある場合</li>
+      <li>法令に基づく開示が必要な場合</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">4</span>外部サービスの利用</h2>
+    <p>本アプリは以下の外部サービスを利用しています。各サービスのプライバシーポリシーもあわせてご確認ください。</p>
+    <ul>
+      <li>Anthropic Claude API（AI判定に使用）</li>
+      <li>Amazon Web Services（サーバー・データ保管）</li>
+      <li>Apple（認証・アプリ内課金）</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">5</span>位置情報について</h2>
+    <p>位置情報は、みっけマップへの記録表示に使用します。位置情報の取得は任意であり、許可しない場合も本アプリの基本機能はご利用いただけます。取得した位置情報はサーバーに保存され、マップ表示以外の目的には使用しません。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">6</span>写真・画像データについて</h2>
+    <p>撮影・選択された写真はAI判定のためにサーバーへ送信されます。当方は送信された画像をAI判定の処理以外の目的で使用しません。なお、AI判定にはAnthropic社のAPIを使用しており、同社のプライバシーポリシーもあわせてご確認ください。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">7</span>データの保管・削除</h2>
+    <p>はっけん記録はサーバーに保存されます。退会した場合、バッジ・AI判定ログ・サブスクリプション情報・はっけん記録・アカウント連携情報を含むすべてのデータをデータベースから完全に削除します。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">8</span>お子様のプライバシー</h2>
+    <p>本アプリは子ども向けのサービスです。13歳未満のお子様がご利用の場合は、保護者の方の同意のもとでご使用ください。お子様の個人情報については特に慎重に取り扱います。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">9</span>プライバシーポリシーの変更</h2>
+    <p>当方は、必要に応じて本ポリシーを変更することがあります。変更した場合は、本ページにて最新のポリシーを掲載します。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">10</span>お問い合わせ</h2>
+    <p>本ポリシーに関するお問い合わせは、以下までご連絡ください。</p>
+    <div class="contact-box">
+      <strong>運営：LIFTOFF</strong><br>
+      サービス名：いきものみっけ！<br>
+      メール：<a href="mailto:liftoff.kimoto@gmail.com">liftoff.kimoto@gmail.com</a>
+    </div>
+  </section>
+
+  <a href="./terms.html" class="nav-link">📄 利用規約はこちら →</a>
+</div>
+
+<footer>
+  © 2026 LIFTOFF. All rights reserved.
+</footer>
+
+</body>
+</html>
